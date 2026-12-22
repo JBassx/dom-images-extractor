@@ -1,4 +1,8 @@
 # findImagesFrom
+
+> [!WARNING]
+> **This project is no longer maintained.** It is kept here for reference only: no new features, bug fixes or security updates will be released. Feel free to fork it.
+
 Get images urls from a given DOM Element
 
 ## Installation
