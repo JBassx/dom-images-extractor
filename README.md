@@ -7,13 +7,17 @@ Get images urls from a given DOM Element
 
 ## Installation
 
+The package is no longer published on npm. Install it directly from GitHub:
+
 ```sh
-    npm i dom-images-extractor
+    npm i github:JBassx/dom-images-extractor
 ```
+
+On npm 12 or later, git dependencies are disabled by default: add `--allow-git=all` to the command.
 
 Import as es module
 ```js   
-    import findImagesFrom from dom-images-extractor
+    import findImagesFrom from 'dom-images-extractor'
 ```
 
 or for browser use:
